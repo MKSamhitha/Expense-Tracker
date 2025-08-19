@@ -29,13 +29,13 @@ private  Long userId;
 	public User() {
 		super();
 	}
-	public User(Long  userId, String name, String email, String password, Expense expense) {
+	public User(Long  userId, String name, String email, String password, List<Expense> expense) {
 		super();
 		this.userId = userId;
 		this.name = name;
 		this.email = email;
 		this.password = password;
-		this.expenses = expenses;
+		this.expenses = expense;
 	}
 	public Long  getUserId() {
 		return userId;
